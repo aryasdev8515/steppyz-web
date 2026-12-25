@@ -1,0 +1,41 @@
+/* Placeholder look, copied from frontend/Steppyz/DesignTokens.swift until Arya sets the
+   visual direction. Plain CSS: no web fonts, no imports, nothing loaded from elsewhere. */
+:root {
+  --midnight: #16193B;
+  --white: #FFFFFF;
+  --sun: #FFD03A;
+  --muted: rgba(255, 255, 255, 0.72);
+  --rule: rgba(255, 255, 255, 0.18);
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--midnight); color: var(--white); }
+
+body {
+  margin: 0 auto;
+  max-width: 40rem;
+  padding: 2.5rem 1.25rem 4rem;
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1 { font-size: 2.5rem; line-height: 1.1; font-weight: 900; margin: 0 0 1rem; }
+h2 { font-size: 1.375rem; margin: 2.25rem 0 0.5rem; }
+p, li { color: var(--white); }
+.lead { font-size: 1.25rem; }
+.small { color: var(--muted); font-size: 0.9375rem; }
+
+a { color: var(--sun); }
+
+nav { display: flex; gap: 1.25rem; margin-bottom: 2.5rem; font-weight: 700; }
+nav a { text-decoration: none; }
+
+.draft {
+  border: 2px solid var(--sun);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+footer { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 1rem; }
